@@ -1,0 +1,13 @@
+query CartInput {
+  cart {
+    lines {
+      id
+      attribute(key: "_free_gift") {
+        value
+      }
+    }
+  }
+  discount {
+    discountClasses
+  }
+}
